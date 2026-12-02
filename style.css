@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f0f7f5;
+  color: #1f2d2a;
+  min-height: 100vh;
+  padding: 40px 16px;
+}
+
+.container {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+  color: #0f766e;
+}
+
+.subtitle {
+  text-align: center;
+  color: #5b6e69;
+  margin: 4px 0 20px;
+  font-size: 0.95rem;
+}
+
+/* ===== Form ===== */
+.form-group {
+  display: flex;
+  gap: 8px;
+}
+
+.form-group input {
+  flex: 1;
+  min-width: 0;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 1px solid #c3d4d0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  background: #fff;
+}
+
+#courseName:focus,
+select:focus {
+  outline: none;
+  border-color: #f59e0b;
+}
+
+button {
+  padding: 10px 16px;
+  background: #0f766e;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button:hover {
+  background: #115e59;
+}
+
+.error {
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 6px;
+}
+
+.empty {
+  text-align: center;
+  font-style: italic;
+  color: #8a9a96;
+  margin: 24px 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Daftar mata kuliah ===== */
+#courseList {
+  list-style: none;
+  margin-top: 16px;
+}
+
+#courseList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid #d8e5e1;
+  border-left: 4px solid #0f766e;
+  padding: 10px 12px;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  animation: fadeIn 0.3s ease;
+}
+
+.course-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.course-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.course-meta {
+  font-size: 0.8rem;
+  color: #5b6e69;
+}
+
+.delete-btn {
+  background: #ef4444;
+  padding: 5px 10px;
+  font-size: 0.8rem;
+}
+
+.delete-btn:hover {
+  background: #dc2626;
+}
+
+/* ===== Ringkasan ===== */
+.summary {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.box {
+  background: #0f766e;
+  color: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+.box.wide {
+  grid-column: 1 / -1;
+  background: #134e4a;
+}
+
+.label {
+  display: block;
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.value {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.value.small {
+  font-size: 1.1rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Layar kecil ===== */
+@media (max-width: 480px) {
+  .form-group {
+    flex-wrap: wrap;
+  }
+  .form-group input {
+    flex: 1 1 100%;
+  }
+  .form-group select {
+    flex: 1;
+  }
+}

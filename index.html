@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kalkulator IPK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Kalkulator IPK</h1>
+    <p class="subtitle">Tambahkan mata kuliah, IPK dihitung otomatis.</p>
+
+    <div class="form-group">
+      <input type="text" id="courseName" placeholder="Nama mata kuliah" maxlength="40">
+      <select id="courseSks" aria-label="Jumlah SKS">
+        <option value="1">1 SKS</option>
+        <option value="2">2 SKS</option>
+        <option value="3" selected>3 SKS</option>
+        <option value="4">4 SKS</option>
+        <option value="6">6 SKS</option>
+      </select>
+      <select id="courseGrade" aria-label="Nilai huruf">
+        <option value="A">A</option>
+        <option value="A-">A-</option>
+        <option value="B+">B+</option>
+        <option value="B">B</option>
+        <option value="B-">B-</option>
+        <option value="C+">C+</option>
+        <option value="C">C</option>
+        <option value="D">D</option>
+        <option value="E">E</option>
+      </select>
+      <button id="addBtn">Tambah</button>
+    </div>
+    <p id="errorMessage" class="error" hidden></p>
+
+    <p id="emptyMessage" class="empty">Belum ada mata kuliah. Yuk tambahkan satu.</p>
+    <ul id="courseList"></ul>
+
+    <div class="summary">
+      <div class="box">
+        <span class="label">Total SKS</span>
+        <span class="value" id="totalSks">0</span>
+      </div>
+      <div class="box">
+        <span class="label">IPK</span>
+        <span class="value" id="ipkValue">0.00</span>
+      </div>
+      <div class="box wide">
+        <span class="label">Predikat</span>
+        <span class="value small" id="predikat">-</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
